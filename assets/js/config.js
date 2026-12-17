@@ -22,7 +22,7 @@ window.SITE_CONFIG = {
     url: '#' // ← 링크프라이스 딥링크로 교체
   },
   // 광고 슬롯 표시 여부. AdSense 코드를 넣은 뒤 false로 바꾸면 빈 박스가 사라집니다.
-  showAdPlaceholder: true,
+  showAdPlaceholder: false,
   adSlotLabel: '광고 영역',
   adSlotNote: 'Google AdSense / 카카오 애드핏 코드를 이 자리에 넣으세요',
 
